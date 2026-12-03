@@ -4,6 +4,7 @@
         
 ## GitHub Activity
            
+- **2026-12-03** — watching [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 - **2026-12-01** — watching [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
 - **2026-11-28** — watching [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)
 - **2026-11-16** — watching [fayazara/Screendrop](https://github.com/fayazara/Screendrop)
