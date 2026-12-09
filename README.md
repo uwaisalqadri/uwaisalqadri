@@ -4,6 +4,9 @@
         
 ## GitHub Activity
            
+- **2026-12-09** — watching [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)
+- **2026-12-09** — watching [JannisX11/blockbench](https://github.com/JannisX11/blockbench)
+- **2026-12-09** — watching [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
 - **2026-12-08** — watching [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 - **2026-12-07** — created branch `main` on [uwaisalqadri/great-motion](https://github.com/uwaisalqadri/great-motion)
 - **2026-12-07** — watching [dayinji/sen-3d-resume](https://github.com/dayinji/sen-3d-resume)
@@ -11,9 +14,6 @@
 - **2026-12-04** — watching [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)
 - **2026-12-04** — watching [open-slide/open-slide](https://github.com/open-slide/open-slide)
 - **2026-12-03** — watching [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-- **2026-12-01** — watching [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
-- **2026-11-28** — watching [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)
-- **2026-11-16** — watching [fayazara/Screendrop](https://github.com/fayazara/Screendrop)
             
 </td>
         
