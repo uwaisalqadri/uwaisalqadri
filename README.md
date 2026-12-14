@@ -4,6 +4,7 @@
         
 ## GitHub Activity
            
+- **2026-12-13** — watching [storytold/vectorcraft](https://github.com/storytold/vectorcraft)
 - **2026-12-11** — watching [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
 - **2026-12-11** — watching [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)
 - **2026-12-10** — watching [jchoi2x/genius-mcp](https://github.com/jchoi2x/genius-mcp)
@@ -13,7 +14,6 @@
 - **2026-12-09** — watching [JannisX11/blockbench](https://github.com/JannisX11/blockbench)
 - **2026-12-09** — watching [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
 - **2026-12-08** — watching [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
-- **2026-12-07** — created branch `main` on [uwaisalqadri/great-motion](https://github.com/uwaisalqadri/great-motion)
             
 </td>
         
