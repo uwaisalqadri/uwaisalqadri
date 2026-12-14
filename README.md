@@ -4,16 +4,16 @@
         
 ## GitHub Activity
            
-- **2026-12-13** — watching [storytold/vectorcraft](https://github.com/storytold/vectorcraft)
-- **2026-12-11** — watching [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)
-- **2026-12-11** — watching [a-ghorbani/pocketpal-ai](https://github.com/a-ghorbani/pocketpal-ai)
-- **2026-12-10** — watching [jchoi2x/genius-mcp](https://github.com/jchoi2x/genius-mcp)
-- **2026-12-10** — watching [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr)
-- **2026-12-10** — watching [gregkop/sketchfab-mcp-server](https://github.com/gregkop/sketchfab-mcp-server)
-- **2026-12-09** — watching [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)
-- **2026-12-09** — watching [JannisX11/blockbench](https://github.com/JannisX11/blockbench)
-- **2026-12-09** — watching [arjun988/blender-skills](https://github.com/arjun988/blender-skills)
-- **2026-12-08** — watching [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+- **2026-12-14** — watching [neuregex/freefield](https://github.com/neuregex/freefield)
+- **2026-12-14** — watching [paywallpro/paywall-gallery](https://github.com/paywallpro/paywall-gallery)
+- **2026-12-14** — watching [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+- **2026-12-14** — watching [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
+- **2026-12-14** — watching [lightningpixel/modly](https://github.com/lightningpixel/modly)
+- **2026-12-14** — watching [Tencent-Hunyuan/HY-Motion-1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0)
+- **2026-12-14** — watching [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig)
+- **2026-12-14** — watching [TencentARC/Pixal3D](https://github.com/TencentARC/Pixal3D)
+- **2026-12-14** — watching [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects)
+- **2026-12-14** — watching [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2)
             
 </td>
         
