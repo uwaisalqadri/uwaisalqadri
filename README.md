@@ -4,7 +4,7 @@
         
 ## GitHub Activity
            
-- **2026-12-22** — watching [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)
+- **2026-12-22** — watching [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft)
 - **2026-12-21** — watching [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)
 - **2026-12-21** — watching [upstash/context7](https://github.com/upstash/context7)
 - **2026-12-21** — watching [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)
